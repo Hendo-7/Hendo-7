@@ -10,9 +10,21 @@
 
 **[Read the field note →](https://github.com/Hendo-7/Hendo-7/blob/main/ssh-triage-field-note.md)**
 
-Two events can look suspicious in the same time window without being related. This worked example shows how I’d separate a rejected SSH attempt from an expected login, identify what still needs verification, and decide whether to escalate. The example uses **synthetic events**, not live logs.
+A worked example of separating a rejected SSH attempt from an expected login, identifying what still needs verification, and deciding whether to escalate. Uses synthetic events. The separate Ubuntu home-lab investigation is in progress.
 
-**Home lab · In progress.** I’m using Ubuntu and OpenSSH to compare an expected sign-in with a controlled failure. The deliverable is a UTC timeline, sanitized evidence, and a written triage decision.
+### 02 / UTC evidence timeline
+
+**[Run the timeline lab →](https://github.com/Hendo-7/soc-analysis-labs#01--build-a-utc-evidence-timeline)**
+
+Put mixed-offset SSH and identity events into a stable UTC timeline. The CLI rejects timestamps without a time zone instead of silently guessing. The sample data includes out-of-order events and a timestamp tie.
+
+### 03 / Identity alert triage
+
+**[Run the sign-in lab →](https://github.com/Hendo-7/soc-analysis-labs#02--explain-a-sign-in-disposition)**
+
+Compare an expected VPN sign-in with a new device followed by privileged activity. The lab explains each recommended disposition and shows why a familiar VPN is not enough to dismiss the second case.
+
+Both runnable labs use Python’s standard library, ship with synthetic data and CLI tests, and make no network calls. These are guided practice projects, not production SOC work.
 
 ## How I investigate
 
