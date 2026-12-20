@@ -1,4 +1,4 @@
-![Stuart Henderson’s defensive security portfolio. An electric hound framed by an eclipse on an aubergine terminal banner.](https://github.com/Hendo-7/Hendo-7/blob/main/tsukuyomi-banner.svg?raw=true)
+![Stuart Henderson’s SOC analysis portfolio, featuring Zolt, the original blue lightning storm hound.](https://github.com/Hendo-7/Hendo-7/blob/main/tsukuyomi-zolt-banner.png?raw=true)
 
 **CompTIA Security+ certified · U.S. Army veteran · Open to junior SOC and cyber defense roles**
 
