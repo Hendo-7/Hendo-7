@@ -6,6 +6,13 @@
 
 ## Featured work
 
+| Project | What it demonstrates |
+| --- | --- |
+| [Tsukuyomi + Sharingan workstation](https://github.com/Hendo-7/soc-analysis-labs/blob/main/terminal-workstation.md) | Hands-on build: Ubuntu Kitty sizing and window recovery, Fastfetch and btop startup, and a separate Kali VM. |
+| [Windows sign-in investigation](https://github.com/Hendo-7/soc-analysis-labs/blob/main/account-incident.md) | Synthetic case: correlate Windows Security, endpoint and flow evidence and write an escalation handoff. |
+| [Vulnerability remediation queue](https://github.com/Hendo-7/soc-analysis-labs/blob/main/remediation-queue.md) | Synthetic case: prioritize by exposure and confirmed evidence, then require a clean retest before closure. |
+
+
 ### 01 / SSH authentication triage
 
 **[Read the field note →](https://github.com/Hendo-7/Hendo-7/blob/main/ssh-triage-field-note.md)**
