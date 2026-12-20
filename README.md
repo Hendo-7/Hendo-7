@@ -1,16 +1,17 @@
-## Hi there 👋
+# Stuart Henderson
 
-<!--
-**Hendo-7/Hendo-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CompTIA Security+ certified · Army veteran · Pursuing junior SOC and cyber defense roles**
 
-Here are some ideas to get you started:
+I’m building a defensive security portfolio through hands-on labs. I focus on what the logs actually show, what they leave unanswered, and when the evidence warrants escalation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current lab: SSH authentication triage
+
+I’m working on a home-lab investigation comparing an expected sign-in with a controlled failure on Ubuntu. The case is designed to produce a UTC timeline, sanitized OpenSSH evidence, and a triage decision supported by that evidence.
+
+### Areas of focus
+
+- **Alert triage:** correlate events and test benign explanations before escalating.
+- **Linux security:** work with Ubuntu, OpenSSH, and system logs in a home lab.
+- **Incident documentation:** write timelines that separate observations from conclusions.
+
+I’m currently preparing for CompTIA CySA+.
