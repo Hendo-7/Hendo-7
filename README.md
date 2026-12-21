@@ -22,3 +22,11 @@ I build Linux lab environments and practice turning security alerts into evidenc
 ## Training
 
 **Earned:** CompTIA Security+ · **In progress:** CompTIA CySA+
+
+## Completed CIAT Security+ labs
+
+- **Windows event logs:** Reviewed endpoint event records in Windows Event Viewer.
+- **Vulnerability assessment:** Ran a Nessus scan in a training environment.
+- **Digital evidence handling:** Completed chain-of-custody documentation for a forensic exercise.
+
+Additional coursework: web application security (SQL injection concepts), Active Directory, VPN configuration, and server backups.
