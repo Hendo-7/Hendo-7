@@ -8,6 +8,7 @@ Exploring junior SOC and cyber defense roles. My focus is authentication triage,
 
 ### Hands-on build
 
+- **Mjölnir Date · custom GNOME Shell extension** — Built a JavaScript extension for my Ubuntu workstation that puts the date in the center of the top bar and leaves the clock on the right.
 - **[Tsukuyomi + Sharingan](https://github.com/Hendo-7/soc-analysis-labs/blob/main/terminal-workstation.md)** — Built an Ubuntu/Kali lab using KVM/QEMU. Diagnosed a Kitty window placement issue by testing each launch separately and adjusting the startup sequence.
 
 ### Analyst exercises · synthetic data
