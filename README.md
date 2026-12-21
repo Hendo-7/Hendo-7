@@ -2,22 +2,22 @@
 
 **CompTIA Security+ certified · U.S. Army veteran · Former police dispatcher**
 
-Exploring junior SOC and cyber defense roles. My focus is authentication triage, evidence timelines, and clear escalation handoffs.
+I build Linux lab environments and practice turning security alerts into evidence-backed decisions. My focus is log analysis, incident triage, and clear escalation handoffs.
 
 ## Featured work
 
-### Hands-on build
+### Hands-on projects
 
-- Built a custom GNOME date and time extension.
-- Built and configured an [Ubuntu and Kali home lab](https://github.com/Hendo-7/soc-analysis-labs/blob/main/terminal-workstation.md).
+- **GNOME Shell development:** Built a custom date and time extension for Ubuntu.
+- **[Ubuntu and Kali home lab](https://github.com/Hendo-7/soc-analysis-labs/blob/main/terminal-workstation.md):** Set up a dedicated practice VM and automated terminal startup.
 
 ### Analyst exercises · synthetic data
 
-- **[Windows sign-in investigation](https://github.com/Hendo-7/soc-analysis-labs/blob/main/account-incident.md)**
-- **[Vulnerability remediation queue](https://github.com/Hendo-7/soc-analysis-labs/blob/main/remediation-queue.md)**
-- **[SSH triage field note](https://github.com/Hendo-7/Hendo-7/blob/main/ssh-triage-field-note.md)**
+- **[Windows sign-in investigation](https://github.com/Hendo-7/soc-analysis-labs/blob/main/account-incident.md)**: Correlate logs and document an escalation.
+- **[Vulnerability remediation queue](https://github.com/Hendo-7/soc-analysis-labs/blob/main/remediation-queue.md)**: Prioritize findings by exposure and verify fixes.
+- **[SSH triage field note](https://github.com/Hendo-7/Hendo-7/blob/main/ssh-triage-field-note.md)**: Distinguish routine sign-ins from activity worth investigating.
 
-[Explore the SOC Analysis Labs](https://github.com/Hendo-7/soc-analysis-labs)
+[Run the SOC Analysis Labs](https://github.com/Hendo-7/soc-analysis-labs#quickstart)
 
 ## Training
 
