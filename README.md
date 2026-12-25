@@ -10,7 +10,7 @@ I build Linux lab environments and practice turning security alerts into evidenc
 
 - **GNOME Shell development:** Built a custom date and time extension for Ubuntu.
 - **[Ubuntu and Kali home lab](https://github.com/Hendo-7/soc-analysis-labs/blob/main/terminal-workstation.md):** Set up a dedicated practice VM and automated terminal startup.
-- **[CySA+ practical coursework](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md):** Windows hardening, network and phishing analysis, vulnerability scanning, remediation and validation, and risk assessment.
+- **[CySA+ practical coursework](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md):** Windows hardening, network and phishing analysis, vulnerability management, incident response and digital forensics.
 
 ### Analyst exercises · synthetic data
 
@@ -29,6 +29,7 @@ I build Linux lab environments and practice turning security alerts into evidenc
 - **Network and phishing analysis:** Wireshark, Nmap, email headers, and indicators.
 - **Vulnerability management:** Nessus, CVSS interpretation, risk-based remediation, and verification scans.
 - **Windows security:** Firewall rules, Group Policy, Registry and CIS hardening guidance.
+- **Incident response and digital forensics:** ATT&CK mapping, incident communication, disk imaging, integrity verification, deleted-file recovery, containment and recovery planning.
 
 [View the coursework index](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md) for training scope and planned evidence write-ups.
 
