@@ -2,7 +2,7 @@
 
 **CompTIA Security+ certified · U.S. Army veteran · Former police dispatcher**
 
-I build Linux lab environments and practice turning security alerts into evidence-backed decisions. My focus is log analysis, incident triage, and clear escalation handoffs.
+I build Linux lab environments and practice turning security alerts into evidence-backed decisions. My focus is log analysis, incident triage, vulnerability management, and clear escalation handoffs.
 
 ## Featured work
 
@@ -10,6 +10,7 @@ I build Linux lab environments and practice turning security alerts into evidenc
 
 - **GNOME Shell development:** Built a custom date and time extension for Ubuntu.
 - **[Ubuntu and Kali home lab](https://github.com/Hendo-7/soc-analysis-labs/blob/main/terminal-workstation.md):** Set up a dedicated practice VM and automated terminal startup.
+- **[CySA+ practical coursework](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md):** Windows hardening, network and phishing analysis, vulnerability scanning, remediation and validation, and risk assessment.
 
 ### Analyst exercises · synthetic data
 
@@ -22,6 +23,14 @@ I build Linux lab environments and practice turning security alerts into evidenc
 ## Training
 
 **Earned:** CompTIA Security+ · **In progress:** CompTIA CySA+
+
+### Sybex CySA+ coursework
+
+- **Network and phishing analysis:** Wireshark, Nmap, email headers, and indicators.
+- **Vulnerability management:** Nessus, CVSS interpretation, risk-based remediation, and verification scans.
+- **Windows security:** Firewall rules, Group Policy, Registry and CIS hardening guidance.
+
+[View the coursework index](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md) for training scope and planned evidence write-ups.
 
 ## Completed CIAT Security+ labs
 
