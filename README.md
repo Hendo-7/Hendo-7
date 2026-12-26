@@ -32,7 +32,7 @@ I build Linux lab environments and practice turning security alerts into evidenc
 - **Incident response and digital forensics:** ATT&CK mapping, incident communication, disk imaging, integrity verification, deleted-file recovery, containment and recovery planning.
 - **Reporting and metrics:** Executive vulnerability summaries, incident reporting, root-cause analysis, after-action reviews and SOC performance KPIs.
 
-[View the coursework index](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md) for training scope and planned evidence write-ups.
+[View the coursework index](https://github.com/Hendo-7/soc-analysis-labs/blob/main/cysa-coursework.md) for the full training scope.
 
 ## Completed CIAT Security+ labs
 
